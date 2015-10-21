@@ -42,3 +42,6 @@ then to pull those changes on a remote system ...
 git pull
 git submodule update
 ```
+
+# Launching an IPS run
+Details to come, once we have some templates in place.
