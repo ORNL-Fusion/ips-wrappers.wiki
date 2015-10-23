@@ -40,7 +40,7 @@ git commit -m 'Updated the submodule pointer'
 then to pull those changes on a remote system ...
 ```
 git pull
-git submodule update
+git submodule update --init --recursive
 ```
 
 # Launching an IPS run
